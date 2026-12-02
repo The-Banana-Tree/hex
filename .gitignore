@@ -1,0 +1,13 @@
+# Python virtual environments (rebuild with: pip install -r requirements.txt)
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PlatformIO build output (rebuilt automatically when you compile)
+.pio/
+
+# Raw ESP32 flash dumps - can contain saved Wi-Fi passwords, so kept local only
+*.bin
